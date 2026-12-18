@@ -25,7 +25,7 @@ The local development address is printed by Vite, normally `http://localhost:517
 - `src/App.vue` — shared application shell.
 - `src/router/` — public routes and per-page metadata.
 - `src/components/` — shared header, contact dialog, footer and season layout.
-- `src/views/` — the six site pages.
+- `src/views/` — the site pages.
 - `src/composables/usePageEffects.js` — scroll reveals and number animations with cleanup on route changes.
 - `assets/` — original fonts, optimized images, sponsor logos and shared styles.
 - `archive/static-v1/` — the pre-migration static HTML, retained as a reference.
@@ -35,12 +35,19 @@ The local development address is printed by Vite, normally `http://localhost:517
 
 - `/`
 - `/uniform`
+- `/resource`
 - `/seasons/powerplay`
 - `/seasons/centerstage`
 - `/seasons/into-the-deep`
 - `/seasons/decode`
 
 The Worker permanently redirects the former `.html` URLs to these canonical routes.
+
+## DECODE CAD
+
+The Resource page loads a simplified, meshopt-compressed assembly from `src/decode.glb` with a matching static preview in `src/decode.webp`. The model comes from the saved tessellation, component transforms and materials in the team's Fusion archive. Use the original F3D for editing and measurements.
+
+`/downloads/22389-decode.f3d` streams the original archive in order from six binary parts in `downloads/`. Each part is at most 24 MiB. Keep the parts together when deploying. Both Vite servers and the Worker provide the single-file URL. A plain static server serving only `dist/` will need equivalent download handling.
 
 ## Deployment
 

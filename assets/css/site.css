@@ -87,7 +87,7 @@
             .nav-dock {
                 top: 3.75rem;
                 left: 1rem;
-                right: 6.25rem;
+                right: 1rem;
                 width: auto;
                 transform: translateY(-50%);
                 justify-content: space-between;
@@ -106,7 +106,7 @@
                 white-space: nowrap;
             }
             .header-contact {
-                top: 3.75rem;
+                top: 1.75rem;
                 right: 1rem;
                 height: 32px;
                 display: inline-flex;
@@ -670,8 +670,9 @@
         }
         .uniform-card:hover img { transform: scale(1.035); filter: contrast(1.04); }
 
+        .nav-dock .nav-item[aria-current="page"] { color: #fff; }
+
         /* Standalone uniform lookbook */
-        .uniform-nav-current { color: #fff !important; }
         .uniform-page-main {
             padding-top: 4rem;
             overflow: hidden;

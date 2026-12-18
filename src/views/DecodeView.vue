@@ -69,7 +69,7 @@ const members = [
     <section id="decode-robot" class="archive-section">
       <p class="section-kicker">02 / Robot &amp; software</p>
       <h2>What changed, and why it worked.</h2>
-      <p>The CAD views show the complete machine. The three systems below explain the rebuilds and measurements that shaped the field-ready robot.</p>
+      <p>Explore the three systems that shaped our robot, or <RouterLink to="/resource" class="cad-link">view the 3D model and download the Fusion file ↗</RouterLink>.</p>
 
       <div class="cad-grid">
         <figure class="cad-frame">
@@ -136,3 +136,8 @@ const members = [
     </section>
   </SeasonShell>
 </template>
+
+<style scoped>
+.cad-link { color: #fff; text-decoration: underline; text-underline-offset: .25em; }
+.cad-link:hover { color: #f87171; }
+</style>

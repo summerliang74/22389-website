@@ -27,6 +27,19 @@ export const routes = [
     },
   },
   {
+    path: '/resource',
+    alias: '/resource.html',
+    name: 'resource',
+    component: () => import('../views/ResourceView.vue'),
+    meta: {
+      title: 'Resource | DECODE Robot CAD | AE86 FTC 22389',
+      description: "Explore AE86 FTC 22389’s DECODE robot in 3D and download the full Autodesk Fusion assembly for the 2025–2026 season.",
+      type: 'website',
+      image: '/assets/images/seasons/decode/robot-cad-1.png',
+      imageAlt: "Front-left CAD view of AE86's DECODE robot",
+    },
+  },
+  {
     path: '/seasons/powerplay',
     alias: '/seasons/powerplay.html',
     name: 'powerplay',
